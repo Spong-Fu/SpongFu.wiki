@@ -33,7 +33,7 @@ These are messages sent *from* the player's browser *to* the server to trigger a
 These are broadcast channels that the client subscribes to in order to receive updates *from* the server.
 
 1.  **Game State Broadcast (High-Frequency)**
-    *   **Destination:** `/topic/game.state/main`
+    *   **Destination:** `/topic/{gameId/game.state/main`
     *   **Direction:** Server -> All Clients
     *   **Purpose:** The main firehose of data. The server broadcasts the entire world state on this topic multiple times per second. This drives the rendering on the frontend.
     *   **Payload:**
@@ -60,7 +60,7 @@ These are broadcast channels that the client subscribes to in order to receive u
         ```
 
 2.  **Game Events Broadcast (Low-Frequency)**
-    *   **Destination:** `/topic/game.events/main`
+    *   **Destination:** `/topic/{gameId}/game.events/main`
     *   **Direction:** Server -> All Clients
     *   **Purpose:** For sending important but infrequent notifications about the game's flow.
     *   **Payload:** An object with a `type` field to distinguish events.
