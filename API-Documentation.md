@@ -1,6 +1,6 @@
 ### WebSocket (STOMP) Destinations
 
-This is the real-time core of the game. The client will connect once to `ws://your-server/game-websocket` and then use these STOMP destinations for all in-game communication.
+This is the real-time core of the game. The client will connect once to `ws://server/ws` and then use these STOMP destinations for all in-game communication.
 
 #### **Client-to-Server Destinations (using the `/app` prefix)**
 
