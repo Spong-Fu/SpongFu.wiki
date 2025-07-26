@@ -66,7 +66,7 @@ These are broadcast channels that the client subscribes to in order to receive u
     *   **Payload:** An object with a `type` field to distinguish events.
         *   *On player join:*
             ```json
-            { "type": "PLAYER_JOINED", "player": { "nickname": "Newbie" } }
+            { "type": "PLAYER_JOINED", "message": "Newbie" } }
             ```
         *   *On countdown start:*
             ```json
@@ -74,7 +74,7 @@ These are broadcast channels that the client subscribes to in order to receive u
             ```
         *   *On round end:*
             ```json
-            { "type": "ROUND_WINNER", "winnerNickname": "PlayerOne" }
+            { "type": "ROUND_WINNER", "message": "PlayerOne" }
             ```
         *   *On Sudden Death trigger:*
             ```json
