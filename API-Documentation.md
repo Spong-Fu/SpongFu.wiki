@@ -7,7 +7,7 @@ This is the real-time core of the game. The client will connect once to `ws://se
 These are messages sent *from* the player's browser *to* the server to trigger an action.
 
 1.  **Join Game & Set Nickname**
-    *   **Destination:** `/app/game.find`
+    *   **Destination:** `/app/{gameId}/action`
     *   **Direction:** Client -> Server
     *   **Purpose:** Sent immediately after a successful connection to register the player's chosen nickname with their session.
     *   **Payload:**
