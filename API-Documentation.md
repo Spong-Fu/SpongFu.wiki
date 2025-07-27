@@ -42,16 +42,16 @@ These are broadcast channels that the client subscribes to in order to receive u
           "arenaRadius": 450.5,
           "players": [
             {
-              "id": "session-123", //i think it wont be needed, but leave for now
               "nickname": "PlayerOne",
-              "x": 150, "y": 200,
+              "x": 150, 
+              "y": 200,
               "size": 1.5,
               "angle": 4.71
             },
             {
-              "id": "session-456", //i think it wont be needed, but leave for now
               "nickname": "DrChaos",
-              "x": 350, "y": 210,
+              "x": 350, 
+              "y": 210,
               "size": 1.1,
               "angle": 1.25
             }
