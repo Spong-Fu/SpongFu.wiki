@@ -7,7 +7,7 @@ This is the real-time core of the game. The client will connect once to `ws://se
 These are messages sent *from* the player's browser *to* the server to trigger an action.
 
 1.  **Join Game & Set Nickname**
-    *   **Destination:** `/app/{gameId}/action`
+    *   **Destination:** `/app/game.find`
     *   **Direction:** Client -> Server
     *   **Purpose:** Sent immediately after a successful connection to register the player's chosen nickname with their session.
     *   **Payload:**
@@ -18,7 +18,7 @@ These are messages sent *from* the player's browser *to* the server to trigger a
         ```
 
 2.  **Perform Player Action**
-    *   **Destination:** `/app/game.action`
+    *   **Destination:** `/app/{gameId}/action`
     *   **Direction:** Client -> Server
     *   **Purpose:** The one and only gameplay command. Sent when the player presses the spacebar.
     *   **Payload:**
