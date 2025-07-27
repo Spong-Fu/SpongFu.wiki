@@ -80,3 +80,7 @@ These are broadcast channels that the client subscribes to in order to receive u
             ```json
             { "type": "SUDDEN_DEATH" }
             ```
+        *   *On player elimination:*
+            ```json
+            { "type": "PLAYER_ELIMINATED", "message": "PlayerTwo" }
+            ```
