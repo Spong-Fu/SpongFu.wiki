@@ -18,7 +18,7 @@ These are messages sent *from* the player's browser *to* the server to trigger a
         ```
 
 2.  **Perform Player Action**
-    *   **Destination:** `/app/{gameId}/action`
+    *   **Destination:** `/app/game.action/{gameId}`
     *   **Direction:** Client -> Server
     *   **Purpose:** The one and only gameplay command. Sent when the player presses the spacebar.
     *   **Payload:**
